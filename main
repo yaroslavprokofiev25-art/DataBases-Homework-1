@@ -1,0 +1,38 @@
+with transaction_summary as(	
+	select
+	    b.branch_name, 
+	    c.full_name,
+	    a.account_number ,
+	    card.card_number,
+	    count(t.transaction_id ) transaction_count,
+	    sum(t.amount ) total_amount -- CTE використав саме тут, бо в цьому шматку коду робляться обчислення і джоіни, тому це доречно робити тут
+	  
+	
+	from hw1.transactions t
+	join hw1.accounts a on t.account_id = a.account_id
+	join hw1.customers c on a.customer_id = c.customer_id
+	join hw1.branches b on c.branch_id =  b.branch_id 
+	left join hw1.cards card on t.card_id = card.card_id
+	where t.amount > 0
+	group by c.full_name, b.branch_name, a.account_number , card.card_number 
+)
+select
+	branch_name,
+	full_name,
+	account_number,
+	card_number,
+	transaction_count,
+	total_amount
+from transaction_summary
+
+union all		-- union all я використав щоб об'єднати два селекта і зробити рядок, де буде відповідно те, що написано в крайньому селекті
+
+select 
+	'Total',
+	'All customers',
+	null,
+	null,
+	sum(transaction_count),
+	sum(total_amount)
+from transaction_summary
+order by total_amount desc; 
