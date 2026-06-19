@@ -1,0 +1,21 @@
+branch_id,branch_name,city,opened_at
+1,Branch #1,Kyiv,2015-04-01
+2,Branch #2,Lviv,2015-06-30
+3,Branch #3,Odesa,2015-09-28
+4,Branch #4,Dnipro,2015-12-27
+5,Branch #5,Kharkiv,2016-03-26
+6,Branch #6,Vinnytsia,2016-06-24
+7,Branch #7,Poltava,2016-09-22
+8,Branch #8,Chernihiv,2016-12-21
+9,Branch #9,Rivne,2017-03-21
+10,Branch #10,Ivano-Frankivsk,2017-06-19
+11,Branch #11,Kyiv,2017-09-17
+12,Branch #12,Lviv,2017-12-16
+13,Branch #13,Odesa,2018-03-16
+14,Branch #14,Dnipro,2018-06-14
+15,Branch #15,Kharkiv,2018-09-12
+16,Branch #16,Vinnytsia,2018-12-11
+17,Branch #17,Poltava,2019-03-11
+18,Branch #18,Chernihiv,2019-06-09
+19,Branch #19,Rivne,2019-09-07
+20,Branch #20,Ivano-Frankivsk,2019-12-06
